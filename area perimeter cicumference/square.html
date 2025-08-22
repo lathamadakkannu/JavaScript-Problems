@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Square Calculations</title>
+  <style>
+    h1 {
+      text-align: center;
+      color: darkgreen;
+      margin-bottom: 20px;
+    }
+    .result {
+      margin: 15px 0;
+      padding: 10px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <script>
+    // Common heading
+    document.write("<h1>Square Calculations</h1>");
+
+    // Function to calculate area
+    function squareArea(a) {
+      const area = a * a;
+      document.write("<div class='result'>Area of the Square (side=" + a + ") = " + area + "</div>");
+    }
+
+    // Function to calculate perimeter
+    function squarePerimeter(a) {
+      const perimeter = 4 * a;
+      document.write("<div class='result'>Perimeter of the Square (side=" + a + ") = " + perimeter + "</div>");
+    }
+
+    // Hardcoded area calculations
+    squareArea(4);
+    squareArea(8);
+
+    // Area using prompt
+    var value = Number(prompt("Enter the value for square area:"));
+    squareArea(value);
+
+    // Hardcoded perimeter calculations
+    squarePerimeter(45);
+    squarePerimeter(7);
+    squarePerimeter(12);
+
+    // Perimeter using prompt
+    var num = Number(prompt("Enter the value for square perimeter:"));
+    squarePerimeter(num);
+  </script>
+</body>
+</html>

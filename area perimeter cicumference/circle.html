@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Circle Calculations</title>
+  <style>
+    h1 {
+      text-align: center;
+      color: darkblue;
+      margin-bottom: 20px;
+    }
+    .result {
+      margin: 15px 0;
+      padding: 10px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <script>
+    const pi = 3.14;
+
+    // Heading
+    document.write("<h1>Circle Calculations</h1>");
+
+    function circleArea(radius) {
+      const area = pi * radius * radius;
+      document.write("<div class='result'>Area of the circle (r=" + radius + ") = " + area + "</div>");
+    }
+
+    function circleCircumference(radius) {
+      const circumference = 2 * pi * radius;
+      document.write("<div class='result'>Circumference of the circle (r=" + radius + ") = " + circumference + "</div>");
+    }
+
+    function circleDiameter(radius) {
+      const diameter = 2 * radius;
+      document.write("<div class='result'>Diameter of the circle (r=" + radius + ") = " + diameter + "</div>");
+    }
+
+    // Calls
+    circleArea(8);
+    circleArea(5);
+
+    circleCircumference(6);
+    circleCircumference(23);
+    circleCircumference(14);
+
+    circleDiameter(43);
+    circleDiameter(76);
+  </script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Calculator using Function</title>
+  <script>
+    function calculator(num1, num2, operator) {
+      let result;
+
+      if (operator === "+") {
+        result = num1 + num2;
+        document.write("Addition of two numbers = " + result + "<br>");
+      } 
+      else if (operator === "-") {
+        result = num1 - num2;
+        document.write("Subtraction of two numbers = " + result + "<br>");
+      } 
+      else if (operator === "*") {
+        result = num1 * num2;
+        document.write("Multiplication of two numbers = " + result + "<br>");
+      } 
+      else if (operator === "/") {
+        result = num1 / num2;
+        document.write("Division of two numbers = " + result + "<br>");
+      } 
+      else if (operator === "%") {
+        result = num1 % num2;
+        document.write("Modulus of two numbers = " + result + "<br>");
+      } 
+      else if (operator === "**") {
+        result = num1 ** num2;
+        document.write("Power of two numbers = " + result + "<br>");
+      } 
+      else {
+        document.write("Invalid operator!<br>");
+      }
+    }
+
+    // Get input values from user
+    let num1 = parseFloat(prompt("Enter the first number:"));
+    let num2 = parseFloat(prompt("Enter the second number:"));
+    let operator = prompt("Enter operator (+, -, *, /, %, **):");
+
+    // Call calculator
+    calculator(num1, num2, operator);
+  </script>
+</head>
+<body>
+</body>
+</html>

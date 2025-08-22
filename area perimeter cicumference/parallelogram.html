@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Parallelogram Calculations</title>
+  <style>
+    h1 {
+      text-align: center;
+      color: darkgreen;
+      margin-bottom: 20px;
+    }
+    .result {
+      margin: 15px 0;
+      padding: 10px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <script>
+    // Common heading
+    document.write("<h1>Parallelogram Calculations</h1>");
+
+    // Function to calculate area
+    function parallelogramArea(base, height) {
+      const area = base * height;
+      document.write("<div class='result'>Area of the Parallelogram (base=" + base + ", height=" + height + ") = " + area + "</div>");
+    }
+
+    // Function to calculate perimeter
+    function parallelogramPerimeter(base, side) {
+      const perimeter = 2 * (base + side);
+      document.write("<div class='result'>Perimeter of the Parallelogram (base=" + base + ", side=" + side + ") = " + perimeter + "</div>");
+    }
+
+    // Calls for area
+    parallelogramArea(5, 8);
+    parallelogramArea(34, 2);
+    parallelogramArea(9, 12);
+
+    // Calls for perimeter
+    parallelogramPerimeter(4, 78);
+    parallelogramPerimeter(3, 99);
+    parallelogramPerimeter(2, 7);
+  </script>
+</body>
+</html>

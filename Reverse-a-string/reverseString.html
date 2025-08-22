@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reverse a String</title>
+  <script>
+    function reverseString(input) {
+      // Check if input is a valid string (letters only)
+      if (/^[a-zA-Z]+$/.test(input)) {
+        let result = "";
+        for (let i = input.length - 1; i >= 0; i--) {
+          result += input[i];
+        }
+        document.write("<p><b>Given String:</b> " + input + "<br>");
+        document.write("<b>Reversed String:</b> " + result + "</p><hr>");
+        return result;
+      } else {
+        document.write("<p style='color:red;'>❌ The given value is not a valid string! Please enter letters only.</p><hr>");
+        return null;
+      }
+    }
+
+    // Run only once
+    let userInput = prompt("Enter a string:");
+    reverseString(userInput);
+  </script>
+</head>
+<body>
+</body>
+</html>

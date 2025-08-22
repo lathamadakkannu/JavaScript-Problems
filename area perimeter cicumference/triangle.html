@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Triangle Calculations</title>
+  <style>
+    h1 {
+      text-align: center;
+      color: darkblue;
+      margin-bottom: 20px;
+    }
+    .result {
+      margin: 15px 0;
+      padding: 10px;
+      font-size: 18px;
+     }
+  </style>
+</head>
+<body>
+  <script>
+    // Common heading
+    document.write("<h1>Triangle Calculations</h1>");
+
+    // Function to calculate area
+    function triangleArea(height, base) {
+      const area = (height * base) / 2;
+      document.write("<div class='result'>Area of the Triangle (height=" + height + ", base=" + base + ") = " + area + "</div>");
+    }
+
+    // Function to calculate perimeter
+    function trianglePerimeter(side1, base, side2) {
+      const perimeter = side1 + base + side2;
+      document.write("<div class='result'>Perimeter of the Triangle (sides=" + side1 + ", " + base + ", " + side2 + ") = " + perimeter + "</div>");
+    }
+
+    // Hardcoded area calculations
+    triangleArea(8, 4);
+    triangleArea(22, 9);
+    triangleArea(8, 15);
+
+    // Hardcoded perimeter calculations
+    trianglePerimeter(3, 5, 6);
+    trianglePerimeter(3, 4, 2);
+    trianglePerimeter(4, 4, 3);
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Math Random Stop Example</title>
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+     margin-top: 50px;
+  }
+
+  h1 {
+    color: #333;
+    margin-bottom: 20px;
+  }
+
+  button {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+
+  button:hover {
+    transform: scale(1.05);
+  }
+
+  button:active {
+    transform: scale(0.95);
+  }
+
+  /* Start button */
+  button:nth-of-type(1) {
+    background-color: #28a745; /* green */
+    color: white;
+  }
+  button:nth-of-type(1):hover {
+    background-color: #218838;
+  }
+
+  /* Stop button */
+  button:nth-of-type(2) {
+    background-color: #dc3545; /* red */
+    color: white;
+  }
+  button:nth-of-type(2):hover {
+    background-color: #c82333;
+  }
+
+  #output {
+    margin-top: 30px;
+    font-size: 18px;
+    color: #444;
+  }
+</style>
+
+</head>
+<body>
+  <h1>Math Random Example</h1>
+  <button onclick="startRandom()">Start</button>
+  <button onclick="stopRandom()">Stop</button>
+  <div id="output"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>

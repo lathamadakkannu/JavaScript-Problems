@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Rectangle Calculations</title>
+  <style>
+    h1 {
+      text-align: center;
+      color: darkblue;
+      margin-bottom: 20px;
+    }
+    .result {
+      margin: 15px 0;
+      padding: 10px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <script>
+    // Common heading
+    document.write("<h1>Rectangle Calculations</h1>");
+
+    // Function to calculate area
+    function rectangleArea(length, width) {
+      const area = length * width;
+      document.write("<div class='result'>Area of the Rectangle (length=" + length + ", width=" + width + ") = " + area + "</div>");
+    }
+
+    // Function to calculate perimeter
+    function rectanglePerimeter(length, width) {
+      const perimeter = 2 * (length + width);
+      document.write("<div class='result'>Perimeter of the Rectangle (length=" + length + ", width=" + width + ") = " + perimeter + "</div>");
+    }
+
+    // Calls for area
+    rectangleArea(4, 6);
+    rectangleArea(5, 8);
+    rectangleArea(2, 9);
+
+    // Calls for perimeter
+    rectanglePerimeter(3, 5);
+    rectanglePerimeter(4, 5);
+    rectanglePerimeter(9, 3);
+  </script>
+</body>
+</html>
